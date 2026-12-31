@@ -117,10 +117,10 @@ Age <- AgeC14_Computation(
 #> >> MCMC Convergence of Age parameters <<
 #> ----------------------------------------------
 #> Sample name   Bayes estimate   Uppers credible interval
-#> A_S-EVA-26510     0.998       1.011 
-#> A_S-EVA-26506     1.013       1.047 
-#> A_S-EVA-26507     1.013       1.036 
-#> A_S-EVA-26508     0.997       1.001 
+#> A_S-EVA-26510     0.997       0.999 
+#> A_S-EVA-26506     1.01        1.018 
+#> A_S-EVA-26507     1       1.022 
+#> A_S-EVA-26508     1.001       1.003 
 #> 
 #> 
 #> ---------------------------------------------------------------------------------------------------
@@ -132,28 +132,28 @@ Age <- AgeC14_Computation(
 #> >> Bayes estimates of Age for each sample and credible interval <<
 #> ------------------------------------------------------
 #> Sample name   Bayes estimate  Credible interval: 
-#> A_S-EVA-26510     41.9494706869048 
+#> A_S-EVA-26510     41.942250411616 
 #>                       lower bound     upper bound
-#>               at level 95%    41.497          42.358 
-#>               at level 68%    41.789          42.157 
+#>               at level 95%    41.4        42.369 
+#>               at level 68%    41.821          42.276 
 #> ------------------------------------------------------
 #> Sample name   Bayes estimate  Credible interval: 
-#> A_S-EVA-26506     45.735898469035 
+#> A_S-EVA-26506     45.7021253410733 
 #>                       lower bound     upper bound
-#>               at level 95%    45.144          46.323 
-#>               at level 68%    45.484          45.984 
+#>               at level 95%    45.103          46.158 
+#>               at level 68%    45.433          45.92 
 #> ------------------------------------------------------
 #> Sample name   Bayes estimate  Credible interval: 
-#> A_S-EVA-26507     44.8447741228687 
+#> A_S-EVA-26507     44.9298663155702 
 #>                       lower bound     upper bound
-#>               at level 95%    43.879          46.026 
-#>               at level 68%    44.312          45.216 
+#>               at level 95%    43.688          45.856 
+#>               at level 68%    44.337          45.256 
 #> ------------------------------------------------------
 #> Sample name   Bayes estimate  Credible interval: 
-#> A_S-EVA-26508     45.1322278368119 
+#> A_S-EVA-26508     45.0185339160883 
 #>                       lower bound     upper bound
-#>               at level 95%    44.134          46.153 
-#>               at level 68%    44.615          45.619 
+#>               at level 95%    44.046          46.013 
+#>               at level 68%    44.396          45.356 
 #> 
 #> ------------------------------------------------------
 
@@ -163,10 +163,10 @@ Age <- AgeC14_Computation(
 plot_Ages(Age)
 
 #>        SAMPLE      AGE HPD68.MIN HPD68.MAX HPD95.MIN HPD95.MAX ALT_SAMPLE_NAME
-#> 1 S-EVA-26510 41.94947    41.789    42.157    41.497    42.358              NA
-#> 2 S-EVA-26506 45.73590    45.484    45.984    45.144    46.323              NA
-#> 3 S-EVA-26507 44.84477    44.312    45.216    43.879    46.026              NA
-#> 4 S-EVA-26508 45.13223    44.615    45.619    44.134    46.153              NA
+#> 1 S-EVA-26510 41.94225    41.821    42.276    41.400    42.369              NA
+#> 2 S-EVA-26506 45.70213    45.433    45.920    45.103    46.158              NA
+#> 3 S-EVA-26507 44.92987    44.337    45.256    43.688    45.856              NA
+#> 4 S-EVA-26508 45.01853    44.396    45.356    44.046    46.013              NA
 #>   AT
 #> 1  4
 #> 2  3
@@ -177,10 +177,10 @@ plot_Ages(Age)
 plot_Ages(Age, plot_mode = "density")
 
 #>        SAMPLE      AGE HPD68.MIN HPD68.MAX HPD95.MIN HPD95.MAX ALT_SAMPLE_NAME
-#> 1 S-EVA-26510 41.94947    41.789    42.157    41.497    42.358              NA
-#> 2 S-EVA-26506 45.73590    45.484    45.984    45.144    46.323              NA
-#> 3 S-EVA-26507 44.84477    44.312    45.216    43.879    46.026              NA
-#> 4 S-EVA-26508 45.13223    44.615    45.619    44.134    46.153              NA
+#> 1 S-EVA-26510 41.94225    41.821    42.276    41.400    42.369              NA
+#> 2 S-EVA-26506 45.70213    45.433    45.920    45.103    46.158              NA
+#> 3 S-EVA-26507 44.92987    44.337    45.256    43.688    45.856              NA
+#> 4 S-EVA-26508 45.01853    44.396    45.356    44.046    46.013              NA
 #>   AT
 #> 1  4
 #> 2  3

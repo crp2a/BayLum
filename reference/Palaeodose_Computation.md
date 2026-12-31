@@ -299,8 +299,8 @@ P=Palaeodose_Computation(DATA=DATA1,Nb_sample=1,SampleNames=c("GDB5"),Iter=100)
 #>  Sample name:  GDB5 
 #> ---------------------
 #>       Point estimate Uppers confidence interval
-#> D_GDB5    1135.54         2595.98 
-#> sD_GDB5   3.58        7.95 
+#> D_GDB5    678.84          4148 
+#> sD_GDB5   3.71        21.48 
 #> 
 #> 
 #> ---------------------------------------------------------------------------------------------------
@@ -314,13 +314,13 @@ P=Palaeodose_Computation(DATA=DATA1,Nb_sample=1,SampleNames=c("GDB5"),Iter=100)
 #>  Sample name:  GDB5 
 #> ---------------------
 #> Parameter     Bayes estimate       Credible interval 
-#> D_GDB5    199.318 
+#> D_GDB5    197.98 
 #>                       lower bound     upper bound
-#>               at level 95%    199         200 
-#>               at level 68%    199         200 
+#>               at level 95%    197         199 
+#>               at level 68%    197         199 
 #> 
 #> Parameter     Bayes estimate       Credible interval 
-#> sD_GDB5   0.001 
+#> sD_GDB5   0.004 
 #>                       lower bound     upper bound
 #>               at level 95%    0       0 
 #>               at level 68%    0       0 

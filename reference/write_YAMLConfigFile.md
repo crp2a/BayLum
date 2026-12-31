@@ -90,5 +90,5 @@ write_YAMLConfigFile(
  output_file = tempfile("configuration.yml"),
  sample = c("samp1", "samp2"),
  settings.rules.endTest = 10)
-#> [1] "/tmp/RtmpfVSTSt/configuration.ymlaef31963ae3b.yml"
+#> [1] "/tmp/RtmpUrkGVU/configuration.ymlae9f3ee030c2.yml"
 ```
