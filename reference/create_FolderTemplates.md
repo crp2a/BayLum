@@ -76,7 +76,7 @@ create_FolderTemplates(tempdir())
 #> 
 #> [create_FolderTemplates()]
 #> -|
-#>  |__(dir created:) /tmp/RtmpUGloM2 
+#>  |__(dir created:) /tmp/RtmpNqVYTU 
 #> All templates created. Please modify the parameters according to your data!
 
 ```

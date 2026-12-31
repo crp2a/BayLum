@@ -28,7 +28,7 @@ Age_Computation(
   I = 1,
   Iter = 50000,
   t = 5,
-  n.chains = 3,
+  n.chains = 2,
   quiet = FALSE,
   roundingOfValue = 3
 )
@@ -338,9 +338,9 @@ Age <- Age_Computation(
 #> >> Results of the Gelman and Rubin criterion of convergence <<
 #> ----------------------------------------------
 #>   Point estimate Uppers confidence interval
-#> A     1.01        1.032 
-#> D     35.474          207.602 
-#> sD    6.459       36.439 
+#> A     1.425       2.437 
+#> D     435.493         1726.439 
+#> sD    3.048       8.942 
 #> 
 #> 
 #> ---------------------------------------------------------------------------------------------------
@@ -349,18 +349,18 @@ Age <- Age_Computation(
 #> 
 #> parameter     Bayes estimate       Credible interval 
 #> ----------------------------------------------
-#> A         24.789 
+#> A         24.206 
 #>                       lower bound     upper bound
-#>               at level 95%    21.2        28.705 
-#>               at level 68%    23.03       27.79 
+#>               at level 95%    21.41       32.6 
+#>               at level 68%    24.2        27.191 
 #> ----------------------------------------------
-#> D         55.192 
+#> D         55.41 
 #>                       lower bound     upper bound
-#>               at level 95%    55.138          55.143 
-#>               at level 68%    55.139          55.142 
+#>               at level 95%    55.828          55.836 
+#>               at level 68%    55.831          55.836 
 #> ----------------------------------------------
-#> sD        0.012 
+#> sD        0.005 
 #>                       lower bound     upper bound
-#>               at level 95%    0.001       0.004 
-#>               at level 68%    0.001       0.003 
+#>               at level 95%    0.004       0.011 
+#>               at level 68%    0.005       0.009 
 ```

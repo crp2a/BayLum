@@ -118,13 +118,13 @@ samp2 <- Luminescence::read_BIN2R(samp2_file, verbose = FALSE, fastForward = FAL
 create_DataFile(yaml_file)
 #> ── BayLum - [create_DataFile()] ────────────────────────────────────────────────
 #> ⠙ Load YAML configuration file ... 
-#> ✔ Load YAML configuration file ...  [5ms]
+#> ✔ Load YAML configuration file ...  [8ms]
 #> 
 #> ⠙ Sanitize sample names ... 
-#> ✔ Sanitize sample names ...  [9ms]
+#> ✔ Sanitize sample names ...  [13ms]
 #> 
 #> ⠙ Generate object list ... 
 #> Error: [create_DataFile()] <samp1> is not a valid object in the working environment!
-#> ✖ Generate object list ...  [14ms]
+#> ✖ Generate object list ...  [20ms]
 #> 
 ```
