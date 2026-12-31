@@ -382,13 +382,22 @@ create_DataFile <- function(
 
     } else {
       ## extract irradiation times
-      IRR_TIME <- Luminescence::merge_RLum(
-        Luminescence::extract_IrradiationTimes(object_list[[x]]))$irr.times$IRR_TIME
-
-      ## remove natural (0 dose)
-      IRR_TIME <- IRR_TIME[c(1, seq(3,length(IRR_TIME),2))]
-      IRR_TIME <- IRR_TIME[-seq(1,length(IRR_TIME), K[x])]
-
+      irr <- Luminescence::extract_IrradiationTimes(
+        object_list[[x]]
+      )
+      
+      IRR_TIME <- as.vector(
+        vapply(
+          irr,
+          function(z) z$irr.times$IRR_TIME,
+          numeric(2L * K[x])
+        )
+      )
+      
+      ## Keep regeneration doses and remove natural dose
+      IRR_TIME <- IRR_TIME[c(1, seq(3, length(IRR_TIME), 2))]
+      IRR_TIME <- IRR_TIME[-seq(1, length(IRR_TIME), K[x])]
+        
     }
 
     ## create matrix with irradiation
