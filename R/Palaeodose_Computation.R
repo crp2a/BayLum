@@ -155,7 +155,7 @@ Palaeodose_Computation<-function(
   distribution = c("cauchy"),
   Iter = 50000,
   t = 5,
-  n.chains = 3
+  n.chains = 2
 ){
 
   PriorPalaeodose=c(0,400)
@@ -211,6 +211,7 @@ Palaeodose_Computation<-function(
       file =con,
       data = dataList,
       n.chains = n.chains,
+      n.threads = min(2L, n.chains),
       n.adapt = Iter
     )
 
