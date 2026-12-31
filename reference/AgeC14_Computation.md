@@ -340,10 +340,10 @@ Age <- AgeC14_Computation(
 #> >> MCMC Convergence of Age parameters <<
 #> ----------------------------------------------
 #> Sample name   Bayes estimate   Uppers credible interval
-#> A_S-EVA-26510     1.003       1.008 
-#> A_S-EVA-26506     1.064       1.187 
-#> A_S-EVA-26507     1       1.001 
-#> A_S-EVA-26508     1.007       1.017 
+#> A_S-EVA-26510     0.996       1 
+#> A_S-EVA-26506     0.998       1 
+#> A_S-EVA-26507     1.021       1.022 
+#> A_S-EVA-26508     1.003       1.006 
 #> 
 #> 
 #> ---------------------------------------------------------------------------------------------------
@@ -355,28 +355,28 @@ Age <- AgeC14_Computation(
 #> >> Bayes estimates of Age for each sample and credible interval <<
 #> ------------------------------------------------------
 #> Sample name   Bayes estimate  Credible interval: 
-#> A_S-EVA-26510     41.9711604937191 
+#> A_S-EVA-26510     41.9792654238902 
 #>                       lower bound     upper bound
-#>               at level 95%    41.496          42.324 
-#>               at level 68%    41.847          42.256 
+#>               at level 95%    41.557          42.4 
+#>               at level 68%    41.853          42.212 
 #> ------------------------------------------------------
 #> Sample name   Bayes estimate  Credible interval: 
-#> A_S-EVA-26506     45.7324204226721 
+#> A_S-EVA-26506     45.7135257475408 
 #>                       lower bound     upper bound
-#>               at level 95%    45.016          46.291 
-#>               at level 68%    45.45       46.063 
+#>               at level 95%    45.013          46.244 
+#>               at level 68%    45.531          46.095 
 #> ------------------------------------------------------
 #> Sample name   Bayes estimate  Credible interval: 
-#> A_S-EVA-26507     44.8341086873129 
+#> A_S-EVA-26507     44.8659563463269 
 #>                       lower bound     upper bound
-#>               at level 95%    43.417          45.877 
-#>               at level 68%    44.265          45.352 
+#>               at level 95%    43.329          45.924 
+#>               at level 68%    44.473          45.378 
 #> ------------------------------------------------------
 #> Sample name   Bayes estimate  Credible interval: 
-#> A_S-EVA-26508     45.1268996653145 
+#> A_S-EVA-26508     45.0301799436556 
 #>                       lower bound     upper bound
-#>               at level 95%    44.342          46.152 
-#>               at level 68%    44.649          45.567 
+#>               at level 95%    43.951          45.95 
+#>               at level 68%    44.6        45.466 
 #> 
 #> ------------------------------------------------------
 

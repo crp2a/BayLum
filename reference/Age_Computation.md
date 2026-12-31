@@ -338,9 +338,9 @@ Age <- Age_Computation(
 #> >> Results of the Gelman and Rubin criterion of convergence <<
 #> ----------------------------------------------
 #>   Point estimate Uppers confidence interval
-#> A     1.425       2.437 
-#> D     435.493         1726.439 
-#> sD    3.048       8.942 
+#> A     1.087       1.236 
+#> D     179.148         654.572 
+#> sD    2.156       10.616 
 #> 
 #> 
 #> ---------------------------------------------------------------------------------------------------
@@ -349,18 +349,18 @@ Age <- Age_Computation(
 #> 
 #> parameter     Bayes estimate       Credible interval 
 #> ----------------------------------------------
-#> A         24.206 
+#> A         24.62 
 #>                       lower bound     upper bound
-#>               at level 95%    21.41       32.6 
-#>               at level 68%    24.2        27.191 
+#>               at level 95%    21.31       29.341 
+#>               at level 68%    22.77       25.926 
 #> ----------------------------------------------
-#> D         55.41 
+#> D         55.333 
 #>                       lower bound     upper bound
-#>               at level 95%    55.828          55.836 
-#>               at level 68%    55.831          55.836 
+#>               at level 95%    55.147          55.151 
+#>               at level 68%    55.147          55.148 
 #> ----------------------------------------------
-#> sD        0.005 
+#> sD        0.006 
 #>                       lower bound     upper bound
-#>               at level 95%    0.004       0.011 
-#>               at level 68%    0.005       0.009 
+#>               at level 95%    0.001       0.003 
+#>               at level 68%    0.002       0.003 
 ```

@@ -32,7 +32,7 @@ Palaeodose_Computation(
   distribution = c("cauchy"),
   Iter = 50000,
   t = 5,
-  n.chains = 3
+  n.chains = 2
 )
 ```
 
@@ -299,8 +299,8 @@ P=Palaeodose_Computation(DATA=DATA1,Nb_sample=1,SampleNames=c("GDB5"),Iter=100)
 #>  Sample name:  GDB5 
 #> ---------------------
 #>       Point estimate Uppers confidence interval
-#> D_GDB5    208.63          1165.01 
-#> sD_GDB5   5.43        32.31 
+#> D_GDB5    1135.54         2595.98 
+#> sD_GDB5   3.58        7.95 
 #> 
 #> 
 #> ---------------------------------------------------------------------------------------------------
@@ -314,13 +314,13 @@ P=Palaeodose_Computation(DATA=DATA1,Nb_sample=1,SampleNames=c("GDB5"),Iter=100)
 #>  Sample name:  GDB5 
 #> ---------------------
 #> Parameter     Bayes estimate       Credible interval 
-#> D_GDB5    200.227 
+#> D_GDB5    199.318 
 #>                       lower bound     upper bound
-#>               at level 95%    200         201 
-#>               at level 68%    200         200 
+#>               at level 95%    199         200 
+#>               at level 68%    199         200 
 #> 
 #> Parameter     Bayes estimate       Credible interval 
-#> sD_GDB5   0.01 
+#> sD_GDB5   0.001 
 #>                       lower bound     upper bound
 #>               at level 95%    0       0 
 #>               at level 68%    0       0 
