@@ -198,7 +198,7 @@ AgeC14_Computation <- function(Data_C14Cal,
  CalibrationCurve = c("IntCal20"),
  Iter = 50000,
  t = 5,
- n.chains = 3,
+ n.chains = 2,
  quiet = FALSE,
  roundingOfValue = 3
 ){
@@ -253,6 +253,7 @@ AgeC14_Computation <- function(Data_C14Cal,
        con,
        data = dataList,
        n.chains = n.chains,
+       n.threads = min(2L, n.chains),
        n.adapt = Iter,
        quiet = quiet
      )

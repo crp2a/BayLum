@@ -28,7 +28,7 @@ AgeS_Computation(
   burnin = 4000,
   adapt = 1000,
   t = 5,
-  n.chains = 3,
+  n.chains = 2,
   jags_method = "rjags",
   autorun = FALSE,
   quiet = FALSE,

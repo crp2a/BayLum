@@ -45,3 +45,5 @@ cran-comments.html
 inst/doc
 docs
 
+.DS_Store
+BayLum.Rproj

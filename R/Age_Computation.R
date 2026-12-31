@@ -188,7 +188,7 @@ Age_Computation <- function(
   I = 1,
   Iter = 50000,
   t = 5,
-  n.chains = 3,
+  n.chains = 2,
   quiet = FALSE,
   roundingOfValue = 3
 ){
